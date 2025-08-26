@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harshita Jalal | Portfolio</title>
+  <style>
+    /* ==== Dark Theme ==== */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #0a0a0a;
+      color: #d1d1d1;
+      line-height: 1.6;
+    }
+    header {
+      background: #111;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #333;
+      position: sticky;
+      top: 0;
+    }
+    header h1 { color: #fff; margin: 0; }
+    nav a {
+      color: #ccc;
+      margin: 0 10px;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+    nav a:hover { color: #fff; }
+    .container { max-width: 1000px; margin: auto; padding: 40px 20px; }
+    section { margin-bottom: 60px; }
+    h2 { color: #fff; border-left: 4px solid #666; padding-left: 10px; }
+    .card {
+      background: #161616;
+      padding: 20px;
+      border-radius: 10px;
+      margin: 15px 0;
+      border: 1px solid #333;
+    }
+    .tags span {
+      display: inline-block;
+      background: #222;
+      border: 1px solid #444;
+      color: #ddd;
+      padding: 5px 10px;
+      margin: 5px;
+      border-radius: 5px;
+      font-size: 0.9em;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      border-top: 1px solid #333;
+      color: #666;
+      font-size: 0.9em;
+    }
+    img {
+      border-radius: 50%;
+      border: 2px solid #333;
+    }
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      align-items: center;
+    }
+    .hero img { width: 140px; height: 140px; object-fit: cover; }
+    .hero div { flex: 1; }
+    .links a {
+      display: inline-block;
+      margin-right: 15px;
+      color: #ccc;
+      text-decoration: none;
+    }
+    .links a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <h1>Harshita Jalal</h1>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#certs">Certifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <!-- HERO -->
+    <section class="hero">
+      <img src="photo.jpg" alt="Harshita Jalal Photo">
+      <div>
+        <h2>B.Tech CSE Student</h2>
+        <p>Passionate and enthusiastic Computer Science student driven by curiosity and innovation. Keen on exploring AI, machine learning, and full-stack development, with hands-on experience in building real-time gesture recognition systems and secure messaging platforms. Always eager to learn, experiment, and contribute to impactful projects</p>
+        <div class="links">
+          <a href="tel:+917302947998">📞 +91 73029 47998</a>
+          <a href="mailto:jalalharshita3@gmail.com">✉️ jalalharshita3@gmail.com</a>
+          <a href="https://www.linkedin.com/in/harshita-jalal-9b6942284" target="_blank">  🌐LinkedIn</a>
+          <a href="https://github.com/harshhiii" target="_blank">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="card">
+        <h3>Secure Spam-Protected P2P Chat App</h3>
+        <p><em>Python · Sockets · Multithreading · ML</em></p>
+        <ul>
+          <li>Built P2P networking with Python sockets and multithreading.</li>
+          <li>Integrated TF-IDF + classifier to detect and block spam.</li>
+          <li>Added custom encryption for secure messaging.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Cross-Language Code Converter</h3>
+        <p><em>Python · Regex · AST Parsing</em></p>
+        <ul>
+          <li>Designed universal AST to translate Python ⇄ Java ⇄ C++.</li>
+          <li>Developed lightweight language parsers, transformers, and generators to handle core constructs (loops, expressions,
+ print statements, functions, and imports), enabling bidirectional translation (e.g., Python Java C++)</li>
+        </ul>
+      </div>
+    <div class="card">
+        <h3>Sign Language Detection Using LSTM</h3>
+        <p><em>Python, Deep LSTM network, OpenPose, Mediapipe Holistic</em></p>
+        <ul>
+          <li>Developed a real-time sign language detection system leveraging Long Short-Term Memory (LSTM) networks to analyze temporal sequences of gestures and trained the model with 20 distinct gestures across 2000 epochs to enhance robustness and learning efficiency improving the accuracy upto 90 percent and reliability of gesture recognition.</li>
+          <li>Integrated real-time video input capturing and processing for sign language detection, achieving improved classification accuracy. Optimized the system’s performance, ensuring low-latency detection suitable for real-time applications.</li>
+          <li>Conducted extensive testing and validation to fine-tune the model, minimizing false positives and improving gesture differentiation.</li> 
+            <li>Implemented scalable architecture, enabling future integration of additional gesture classes and broader sign language vocabularies.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="tags">
+        <span>C/C++</span><span>Python</span><span>JavaScript</span><span>SQL</span><span>React</span>
+        <span>Git</span><span>VS Code</span><span>NumPy</span><span>Pandas</span><span>Machine Learning</span>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education">
+      <h2>Education</h2>
+      <div class="card"><b>Graphic Era Hill University</b><br>B.Tech — Computer Science & Engineering (2026)<br>CGPA: 8.69</div>
+      <div class="card"><b>Universal Convent Sr. Sec. School</b><br>Intermediate — 92.2% (2022)</div>
+      <div class="card"><b>Universal Convent Sr. Sec. School</b><br>High School — 94.4% (2020)</div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certs">
+      <h2>Certifications</h2>
+      <div class="card">Java Programming (NPTEL) — IIT Kharagpur</div>
+      <div class="card">AWS Cloud Practitioner (Udemy)</div>
+    </section>
+
+    
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="card">
+        📞 +91 73029 47998<br>
+        ✉️ jalalharshita3@gmail.com<br>
+        🌐 <a href="https://www.linkedin.com/in/harshita-jalal-9b6942284">LinkedIn</a> | 
+        <a href="https://github.com/harshhiii">GitHub</a>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    © 2025 Harshita Jalal 
+</body>
+</html>
